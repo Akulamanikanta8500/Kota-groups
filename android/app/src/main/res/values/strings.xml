@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kota Group India</string>
+    <string name="title_activity_main">Kota Group India</string>
+    <string name="package_name">com.kotagroupindia.app</string>
+    <string name="custom_url_scheme">com.kotagroupindia.app</string>
+</resources>

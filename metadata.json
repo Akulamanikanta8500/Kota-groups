@@ -1,0 +1,6 @@
+{
+  "name": "KOTA GROUP INDIA",
+  "description": "KOTA GROUP INDIA official application launcher and multi-portal platform connecting all group enterprises, trusts, and initiatives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

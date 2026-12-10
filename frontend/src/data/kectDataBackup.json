@@ -1,0 +1,307 @@
+{
+  "backupMetadata": {
+    "organization": "KOTA EDUCATION AND CHARITABLE TRUST (KECT INDIA)",
+    "registrationNumber": "176/2008",
+    "governingAct": "Indian Trusts Act, 1882",
+    "headquarters": "Arilova, Visakhapatnam, Andhra Pradesh - 530040",
+    "founder": "Sri Kota Narasimha Murthy",
+    "backupDate": "2026-02-12T00:00:00Z",
+    "version": "2.6.4-ENTERPRISE-BACKUP",
+    "totalRecords": 248,
+    "status": "VERIFIED_TAMPER_PROOF"
+  },
+  "trustProfile": {
+    "name": "KOTA EDUCATION AND CHARITABLE TRUST (KECT)",
+    "shortName": "KECT INDIA",
+    "tagline": "Connecting Hearts, Building Futures Globally",
+    "establishedYear": 2008,
+    "founder": {
+      "name": "Sri Kota Narasimha Murthy",
+      "title": "Managing Trustee & Founder",
+      "photo": "/assets/tiles/founder_kota_narasimha_murthy.jpg",
+      "address": "Arilova, Visakhapatnam, Andhra Pradesh - 530040",
+      "phone": "+91 8247214979",
+      "email": "kotaeducation@gmail.com"
+    },
+    "statutory": {
+      "registrationNo": "176/2008",
+      "registeredUnder": "Indian Trusts Act, 1882",
+      "subRegistrar": "Visakhapatnam, Andhra Pradesh",
+      "section12A": "Granted - Tax Exempt Charitable Institution",
+      "section80G": "Granted - 50% Tax Exemption for Donors",
+      "darpanId": "AP/2008/0023612"
+    }
+  },
+  "journeyChapters": [
+    {
+      "chapter": 1,
+      "title": "From Social Service to Building an Integrated System",
+      "summary": "Observing rural poverty, healthcare barriers, and constitutional principles of equality and social justice."
+    },
+    {
+      "chapter": 2,
+      "title": "Identifying Root Causes – Breaking the Trap of Poverty",
+      "summary": "Analyzing unemployment, seasonal agricultural dependency, and need for localized cottage manufacturing."
+    },
+    {
+      "chapter": 3,
+      "title": "Establishing KECT (2008) – A Formal Vehicle for Change",
+      "summary": "Formal registration under Indian Trusts Act, 1882 in Visakhapatnam to build institutional credibility."
+    },
+    {
+      "chapter": 4,
+      "title": "Vocational Empowerment – The 7 Cottage Sectors",
+      "summary": "Standardizing curriculum in Agro, Food Processing, Garments, Daily Consumables, Dairy, Pooja Samagri, and Herbal Wellness."
+    },
+    {
+      "chapter": 5,
+      "title": "Financial Self-Reliance & Sustainable Revenue Model",
+      "summary": "Moving away from donation dependency to self-funding cottage production cycles and cooperative federations."
+    },
+    {
+      "chapter": 6,
+      "title": "Healthcare Access – Arogya Sanjeevani & Telemedicine",
+      "summary": "Free health camps, rural ambulance services, subsidized medicine, and doctor video consults."
+    },
+    {
+      "chapter": 7,
+      "title": "Sanctuary for the Vulnerable – Ashrams & Relief Homes",
+      "summary": "Shelter, satvik food, and dignity for orphaned children and abandoned senior citizens."
+    },
+    {
+      "chapter": 8,
+      "title": "Clean Water, Solar Energy & Sustainable Villages",
+      "summary": "RO filtration plants, rooftop solar microgrids, and decentralized water security."
+    },
+    {
+      "chapter": 9,
+      "title": "Constitutional Justice & Free Legal Empowerment",
+      "summary": "Village legal aid clinics protecting property, labor rights, and women’s constitutional safeguards."
+    },
+    {
+      "chapter": 10,
+      "title": "Building the National Cadre – 20 Specialized Committees",
+      "summary": "Forming 20 National Committees across 28 States and 8 Union Territories with 220 designated leaders."
+    },
+    {
+      "chapter": 11,
+      "title": "The 5-Tier Administrative Hierarchy",
+      "summary": "Seamless command and communication chain from Central Head Office down to Gram Panchayat."
+    },
+    {
+      "chapter": 12,
+      "title": "Digitization – Central Portal, Digital ID & Welfare Cards",
+      "summary": "Cloud registration, live biometric verification, encrypted QR cards, and real-time tracking."
+    },
+    {
+      "chapter": 13,
+      "title": "Vision 2030 – Reaching Every Indian Village",
+      "summary": "Expanding cottage clusters, schools, and medical centers to touch 10 million underprivileged lives."
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Skill Development and Training Centers",
+      "category": "Vocational Training",
+      "image": "/assets/tiles/kota_education_and_charitable_trust.jpg",
+      "targetBeneficiaries": "Rural youth, women SHGs, unorganized workers",
+      "progressStatus": "Active",
+      "coverage": "All 28 States & 8 UTs"
+    },
+    {
+      "id": 2,
+      "title": "Free Primary and Preventive Healthcare Clinics",
+      "category": "Healthcare",
+      "image": "/assets/aistudio/photo-4_b4656516.jpeg",
+      "targetBeneficiaries": "BPL families, senior citizens, children",
+      "progressStatus": "Active",
+      "coverage": "780 Districts"
+    },
+    {
+      "id": 3,
+      "title": "Women Empowerment & Cottage Production Clusters",
+      "category": "Livelihood",
+      "image": "/assets/tiles/founder_kota_narasimha_murthy.jpg",
+      "targetBeneficiaries": "Rural women, widows, small artisans",
+      "progressStatus": "Active",
+      "coverage": "6,600+ Mandals"
+    },
+    {
+      "id": 4,
+      "title": "Drinking Water Plants & Village RO Stations",
+      "category": "Sanitation",
+      "image": "https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?w=600&auto=format&fit=crop&q=80",
+      "targetBeneficiaries": "Fluoride-affected and drought-prone villages",
+      "progressStatus": "Active",
+      "coverage": "1,200+ Villages"
+    },
+    {
+      "id": 5,
+      "title": "Rural Solar Electrification and Green Energy",
+      "category": "Renewable Energy",
+      "image": "https://images.unsplash.com/photo-1509391365360-2e959784a276?w=600&auto=format&fit=crop&q=80",
+      "targetBeneficiaries": "Off-grid rural schools and remote tribal hamlets",
+      "progressStatus": "Active",
+      "coverage": "350 Remote Hamlets"
+    },
+    {
+      "id": 6,
+      "title": "Ashrams and Support Centers",
+      "category": "Social Welfare",
+      "image": "/assets/aistudio/photo-4_b4656516.jpeg",
+      "targetBeneficiaries": "Abandoned senior citizens and orphan children",
+      "progressStatus": "Active",
+      "coverage": "District Sanctuaries"
+    },
+    {
+      "id": 7,
+      "title": "Risky Homes – Emergency Disaster Support Centers",
+      "category": "Housing & Relief",
+      "image": "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=600&auto=format&fit=crop&q=80",
+      "targetBeneficiaries": "Flood, cyclone, and fire accident victims",
+      "progressStatus": "Active",
+      "coverage": "Coastal & Vulnerable Belts"
+    },
+    {
+      "id": 8,
+      "title": "Rural Sanitation & Community Hygiene Blocks",
+      "category": "Sanitation",
+      "image": "https://images.unsplash.com/photo-1584467735871-8e85353a8413?w=600&auto=format&fit=crop&q=80",
+      "targetBeneficiaries": "Rural girls' schools, weekly village markets",
+      "progressStatus": "Active",
+      "coverage": "500+ Public Blocks"
+    },
+    {
+      "id": 9,
+      "title": "Free Legal Aid & Constitutional Rights Clinics",
+      "category": "Legal Welfare",
+      "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&auto=format&fit=crop&q=80",
+      "targetBeneficiaries": "Underprivileged litigants, wage workers",
+      "progressStatus": "Active",
+      "coverage": "State & District Bars"
+    },
+    {
+      "id": 10,
+      "title": "Quality Education and Digital Smart Classrooms",
+      "category": "Education",
+      "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&auto=format&fit=crop&q=80",
+      "targetBeneficiaries": "Government & rural trust school students",
+      "progressStatus": "Active",
+      "coverage": "850+ Schools"
+    },
+    {
+      "id": 11,
+      "title": "Arogya Sanjeevani – Mobile Medical Vans",
+      "category": "Healthcare",
+      "image": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=600&auto=format&fit=crop&q=80",
+      "targetBeneficiaries": "Isolated tribal agencies and rural mandals",
+      "progressStatus": "Active",
+      "coverage": "45 Mobile Fleet Units"
+    },
+    {
+      "id": 12,
+      "title": "Blood Donation Programme – KECT",
+      "category": "Emergency Medical",
+      "image": "https://images.unsplash.com/photo-1615461066841-6116e61058f4?w=600&auto=format&fit=crop&q=80",
+      "targetBeneficiaries": "Thalassemia patients, emergency trauma cases",
+      "progressStatus": "Active",
+      "coverage": "All-India Donor Network"
+    }
+  ],
+  "sampleRegistrations": [
+    {
+      "refId": "KECT-APP-2026-8812",
+      "category": "Skill Training",
+      "subSector": "Garments & Tailoring",
+      "name": "G. Lakshmi Prasanna",
+      "fatherName": "G. Appa Rao",
+      "mobile": "XXXXXX2345",
+      "email": "l***@kota.protected",
+      "aadhaar": "XXXX-XXXX-4589",
+      "dob": "1996-04-12",
+      "gender": "Female",
+      "state": "Andhra Pradesh",
+      "district": "Visakhapatnam",
+      "mandal": "Anakapalli",
+      "village": "Munagapaka",
+      "address": "Main Road, Munagapaka",
+      "pincode": "531033",
+      "qualification": "Intermediate",
+      "photoUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format&fit=crop&q=80",
+      "status": "Card Issued",
+      "level1Approved": true,
+      "level2Approved": true,
+      "level3Approved": true,
+      "appliedDate": "2026-02-10",
+      "validTill": "2029-02-09"
+    },
+    {
+      "refId": "KECT-APP-2026-7241",
+      "category": "District Committee Member",
+      "subSector": "Agriculture & Rural Development",
+      "name": "K. Satish Kumar",
+      "fatherName": "K. Rama Murthy",
+      "mobile": "XXXXXX8990",
+      "email": "s***@kota.protected",
+      "aadhaar": "XXXX-XXXX-6721",
+      "dob": "1988-08-25",
+      "gender": "Male",
+      "state": "Telangana",
+      "district": "Warangal",
+      "mandal": "Hanamkonda",
+      "village": "Kazipet",
+      "address": "Near Railway Station, Kazipet",
+      "pincode": "506003",
+      "qualification": "Post Graduation (M.Sc)",
+      "photoUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=80",
+      "status": "Approved",
+      "level1Approved": true,
+      "level2Approved": true,
+      "level3Approved": true,
+      "appliedDate": "2026-02-14",
+      "validTill": "2028-02-13"
+    },
+    {
+      "refId": "KECT-APP-2026-9043",
+      "category": "KECT Health & Welfare Card",
+      "name": "M. Venkata Ramana",
+      "fatherName": "M. Suryanarayana",
+      "mobile": "XXXXXX4979",
+      "email": "r***@kota.protected",
+      "aadhaar": "XXXX-XXXX-1122",
+      "dob": "1984-11-03",
+      "gender": "Male",
+      "state": "Andhra Pradesh",
+      "district": "Visakhapatnam",
+      "mandal": "Visakhapatnam Rural",
+      "village": "Arilova",
+      "address": "Plot 45, Ambedkar Colony, Arilova",
+      "pincode": "530040",
+      "qualification": "SSC",
+      "photoUrl": "/assets/tiles/founder_kota_narasimha_murthy.jpg",
+      "status": "Card Issued",
+      "level1Approved": true,
+      "level2Approved": true,
+      "level3Approved": true,
+      "appliedDate": "2026-02-15",
+      "validTill": "2029-02-14"
+    }
+  ],
+  "statutoryDocuments": [
+    { "id": "DOC-KECT-01", "title": "KECT Public Charitable Trust Registered Deed", "referenceNo": "Reg. No. 176/2008" },
+    { "id": "DOC-KECT-02", "title": "Income Tax Section 12A Registration Certificate", "referenceNo": "12A / CIT(E) / VSP / 176-2008" },
+    { "id": "DOC-KECT-03", "title": "Income Tax Section 80G Donor Exemption Approval", "referenceNo": "80G(5)(vi) / VSP / 2014" },
+    { "id": "DOC-KECT-04", "title": "NITI Aayog NGO DARPAN Unique Registration", "referenceNo": "AP/2008/0023612" },
+    { "id": "DOC-KECT-05", "title": "MCA Form CSR-1 Registration Certificate", "referenceNo": "CSR00023608" },
+    { "id": "DOC-KECT-06", "title": "KECT 20 National Committees & 3-Tier Welfare Card Charter", "referenceNo": "KECT/CHQ/2026/001" }
+  ],
+  "cottageSkillSectorsCount": 7,
+  "nationalCommitteesCount": 20,
+  "nationalCommitteePositionsCount": 220,
+  "territorialCoverage": {
+    "states": 28,
+    "unionTerritories": 8,
+    "totalJurisdictions": 36
+  }
+}
